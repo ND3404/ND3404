@@ -2,7 +2,7 @@
 
 **Founder & Construction Project Management Consultant — In Project LLC**
 Construction Project / Program Management · Project Controls · Construction Data Analytics
-Lehi, Utah · MS, PMP® · English and Spanish
+Lehi, Utah · English and Spanish
 
 15+ years leading construction, design, and consulting work — multimillion-dollar
 portfolios, concurrent projects, multidisciplinary teams, budgets, schedules,
