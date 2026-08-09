@@ -11,7 +11,7 @@ procurement, contracts, risk, quality, change control, and stakeholder governanc
 The recent work applies that background to measurement: project controls, dashboards,
 and predictive analytics that surface a problem while there is still time to act on it.
 
-**[Portfolio and case studies →](https://narciso-dickson-portfolio.vercel.app)**
+**[Portfolio and case studies →](https://narcisodickson.com)**
 
 ---
 
@@ -30,7 +30,7 @@ Which project-controls metrics move first, early enough to intervene?
 | Result | 13.0% forecast overrun · weighted CPI 0.884 · 33.7-day average delay |
 | Key finding | Contingency burn ratio has the strongest tested association with final overrun (Pearson r = 0.901), and is measurable from month one |
 
-[Case study](https://narciso-dickson-portfolio.vercel.app/projects/construction-project-controls-analytics) ·
+[Case study](https://narcisodickson.com/projects/construction-project-controls-analytics) ·
 [Repository](https://github.com/ND3404/construction-project-controls-analytics)
 
 ### Construction Change Order and RFI Analytics — *diagnostic, workflow*
@@ -43,7 +43,7 @@ Where do change-order and RFI workflows create cost and schedule exposure?
 | Result | 12.21-day average RFI response · 45.7% on-time · $204.57M approved change value |
 | Key finding | RFI response time and change approval cycle move together (Pearson r = 0.817) — they behave as one decision system, not two |
 
-[Case study](https://narciso-dickson-portfolio.vercel.app/projects/construction-change-order-rfi-analytics) ·
+[Case study](https://narcisodickson.com/projects/construction-change-order-rfi-analytics) ·
 [Repository](https://github.com/ND3404/construction-change-order-rfi-analytics)
 
 ### Predictive Construction Project Overrun Model — *predictive, early warning*
@@ -56,7 +56,7 @@ Can a material overrun or delay be predicted while intervention is still possibl
 | Result | Cost-overrun ROC-AUC 0.899 · schedule-delay ROC-AUC 0.756 (2025 test period) |
 | Key finding | Cost overrun is predictable early; schedule delay is harder and degrades over time — reported as a monitoring concern rather than smoothed away |
 
-[Case study](https://narciso-dickson-portfolio.vercel.app/projects/predictive-construction-project-overrun-model) ·
+[Case study](https://narcisodickson.com/projects/predictive-construction-project-overrun-model) ·
 [Repository](https://github.com/ND3404/predictive-construction-project-overrun-model)
 
 > **On the data.** These three case studies use datasets generated for portfolio
@@ -83,7 +83,7 @@ Specialization · Construction Management Specialization (Columbia University / 
 
 ## Elsewhere
 
-[Portfolio](https://narciso-dickson-portfolio.vercel.app) ·
+[Portfolio](https://narcisodickson.com) ·
 [LinkedIn](https://www.linkedin.com/in/narcisodickson) ·
 [In Project](https://www.inprojectmanagement.com/) ·
 [In Project AI](https://agents.inprojectmanagement.com/) ·
