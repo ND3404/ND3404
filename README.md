@@ -86,7 +86,7 @@ Specialization · Construction Management Specialization (Columbia University / 
 [Portfolio](https://narcisodickson.com) ·
 [LinkedIn](https://www.linkedin.com/in/narcisodickson) ·
 [In Project](https://www.inprojectmanagement.com/) ·
-[In Project AI](https://agents.inprojectmanagement.com/) ·
+[In Project AI](https://app.inprojectai.com/) ·
 [ndickson@inprojectmanagement.com](mailto:ndickson@inprojectmanagement.com)
 
 Open to construction project and program management, project controls, construction
