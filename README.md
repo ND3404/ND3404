@@ -1,6 +1,6 @@
 # Narciso M. Dickson
 
-**Founder & Construction Project Management Consultant — In Project LLC**
+**Senior Program & Project Manager — In Project LLC**
 Construction Project / Program Management · Project Controls · Construction Data Analytics
 Lehi, Utah · English and Spanish
 
